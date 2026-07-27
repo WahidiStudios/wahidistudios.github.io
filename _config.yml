@@ -1,0 +1,9 @@
+title: Wahidi Studios Blog
+description: Latest news, updates, and Islamic tech insights.
+baseurl: "/blog"
+url: "https://github.io"
+
+# Jekyll Settings
+theme: minima
+plugins:
+  - jekyll-feed
